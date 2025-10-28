@@ -3,3 +3,8 @@ cache/
 crytic-export/
 node_modules/
 typechain/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
